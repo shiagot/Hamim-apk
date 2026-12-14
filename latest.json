@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "0.09",
   "apkUrl": "https://github.com/shiagot/Hamim-apk/releases/latest/download/Hamim-v0.09.apk",
-  "releaseNotes": "تحسينات وإصلاحات وتحسين الادوات المصغرة والالوان والمهام."
+  "releaseNotes": "تصحيح الالوان لمهام شاشة القفل."
 }
